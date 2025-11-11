@@ -1,0 +1,755 @@
+#parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 30%;
+    height: 70%;
+    top: 15%;
+    left: 35%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 42%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 12%;
+    border-radius: 8px;
+}
+#git:hover{
+     background-color: rgb(231, 239, 1);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+   background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 12%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(231, 239, 1);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 12%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(211, 238, 1);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(231, 239, 1);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 12%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 12%;
+    border-radius: 8px;
+}
+#instagram:hover{
+   background-color: rgb(231, 239, 1);
+    color: white;
+}
+
+
+@media (max-width:320px){
+    #parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 77%;
+    height: 75%;
+    top: 12%;
+    left: 14%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 42%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 10%;
+    border-radius: 8px;
+}
+#git:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+
+
+}
+
+@media(min-width:321px) and (max-width:425px){
+    #parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 82%;
+    height: 75%;
+    top: 12%;
+    left: 10%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 42%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 10%;
+    border-radius: 8px;
+}
+#git:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+
+
+}
+@media(min-width:425px) and (max-width:525px){
+    #parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 82%;
+    height: 75%;
+    top: 12%;
+    left: 10%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 42%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 13px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 10%;
+    border-radius: 8px;
+}
+#git:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 8px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+
+
+}
+@media(min-width:525px) and (max-width:767px){
+    #parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 86%;
+    height: 80%;
+    top: 10%;
+    left: 8%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 42%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 13px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 10%;
+    border-radius: 8px;
+}
+#git:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 10%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 10%;
+    border-radius: 8px;
+}
+#instagram:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+
+
+}
+@media(min-width:767px) and (max-width:1024px){
+    #parent{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+#overlay{
+    position: absolute;
+    width: 86%;
+    height: 80%;
+    top: 10%;
+    left: 8%;
+    background-color: rgb(32, 32, 33);
+}
+
+#image{
+    position: absolute;
+    top: 7%;
+    left: 46%;
+    border-radius: 60%;
+    height: 15%;
+}
+#name{
+    position: relative;
+   text-align: center;
+    top: 20%;
+    color: white;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+#state{
+    color: rgb(222, 222, 6);
+    font-size: 13px;
+
+}
+
+#front{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    
+}
+#git{
+    position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 50%;
+    left: 12%;
+    border-radius: 8px;
+}
+#git:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#front1{
+    position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 60%;
+    left: 12%;
+    border-radius: 8px;
+
+}
+#front1:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#linkd{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 70%;
+    left: 12%;
+    border-radius: 8px;
+
+}
+#linkd:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+#twitter{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 80%;
+    left: 12%;
+    border-radius: 8px;
+}
+#instagram{
+     position: absolute;
+    width: 70%;
+    padding: 9.9px;
+    background-color: rgb(52, 51, 51);
+    text-align: center;
+    top: 90%;
+    left: 12%;
+    border-radius: 8px;
+}
+#instagram:hover{
+    background-color: rgb(170, 249, 0);
+    color: white;
+}
+
+
+}
